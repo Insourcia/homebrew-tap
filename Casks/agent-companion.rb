@@ -1,11 +1,11 @@
 cask "agent-companion" do
-  version "0.4.0"
-  sha256 "aba2747254dfdfe72c27b89c16620c19dcaa9df8857700d44650e23dd9e870f7"
+  version "0.5.0"
+  sha256 "01d15355b09c2623ab2c65d82a1fe056f0cd6b21c19d5f7318be73b7573cea52"
 
-  url "https://github.com/Insourcia/agent-companion/releases/download/v#{version}/Agent-Companion-#{version}.zip"
+  url "https://github.com/Insourcia/agent-companion-releases/releases/download/v#{version}/Agent-Companion-#{version}.zip"
   name "Agent Companion"
   desc "Menu bar companion for Claude Code sessions"
-  homepage "https://github.com/Insourcia/agent-companion"
+  homepage "https://github.com/Insourcia/agent-companion-releases"
 
   livecheck do
     url :url
