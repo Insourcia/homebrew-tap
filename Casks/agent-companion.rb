@@ -1,6 +1,6 @@
 cask "agent-companion" do
-  version "0.5.11"
-  sha256 "1152d83f3c28c078cf78bf94c150f45c6169f57250f466ffd51371a5837bb141"
+  version "0.5.12"
+  sha256 "eb4d5926994ba58bfc07805059c1eff451fb45b6dee044c2115e6ad451a17804"
 
   url "https://github.com/Insourcia/agent-companion/releases/download/v#{version}/Agent-Companion-#{version}.zip"
   name "Agent Companion"
