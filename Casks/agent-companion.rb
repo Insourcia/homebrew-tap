@@ -1,11 +1,11 @@
 cask "agent-companion" do
-  version "0.5.81"
-  sha256 "4e7a9820e837c85f369891195967aff7d8e70c31d12f6c67eeb5a7f17d18167d"
+  version "0.5.82"
+  sha256 "6914531377d11f4a76d5da19c9bb30805315c71b254b7cfe7cf8f2e5a8c6175c"
 
-  url "https://github.com/Insourcia/agent-companion/releases/download/v#{version}/Agent-Companion-#{version}.zip"
+  url "https://github.com/renaudjx/agent-companion/releases/download/v#{version}/Agent-Companion-#{version}.zip"
   name "Agent Companion"
   desc "Companion app for running many Claude Code sessions across several accounts"
-  homepage "https://github.com/Insourcia/agent-companion"
+  homepage "https://github.com/renaudjx/agent-companion"
 
   livecheck do
     url :url
